@@ -1,36 +1,20 @@
-
 # Hola, soy Juan Soto 👋
 
-### Data Analytics | Business Intelligence | People Analytics
+### Análisis de datos de RR. HH. | People Analytics | HRIS
 
-Soy Administrador de Empresas y Especialista en Ciencia de Datos y Analítica, con más de 8 años de experiencia en nómina, seguridad social, HR Tech y gestión de procesos empresariales.
+Administrador de Empresas y especialista en Ciencia de Datos y Analítica. Trabajé en nómina, seguridad social y HR Tech, y hoy uso esa experiencia para analizar datos de Recursos Humanos.
 
-Actualmente estoy orientando mi carrera hacia el análisis de datos, combinando mi experiencia de negocio con herramientas analíticas para transformar información en decisiones estratégicas.
+## 📊 Proyecto destacado
 
-## 🛠️ Tecnologías y herramientas
+### [Cumplimiento de capacitaciones obligatorias](https://github.com/Juan98383/cumplimiento-capacitaciones-rrhh)
+Análisis de 4.921 cursos obligatorios de 703 empleados (datos ficticios) para identificar vencimientos, faltantes y prioridades.
+**Power BI · Power Query · SQL · Python**
 
-- **Análisis de datos:** Python, SQL, Excel, Power Query
-- **Business Intelligence:** Power BI
-- **Ciencia de datos:** Estadística, análisis predictivo y Machine Learning
-- **Otras herramientas:** MongoDB, Google Colab, n8n
+## 🛠️ Herramientas
 
-## 📊 Proyectos
-
-### Predicción de precios del diésel en Colombia
-Análisis de series temporales y modelado predictivo aplicado al sector transporte.
-
-[Ver repositorio](https://github.com/Juan98383/tesis-diesel-transporte-colombia)
-
-### Aplicación de gastos de viaje
-Aplicación para registrar y consultar gastos de viajes.
-
-[Ver aplicación](https://transcendent-sawine-80b09b.netlify.app/)
-
-## 🎯 Próximos proyectos
-
-- People Analytics & Payroll Dashboard
-- Customer Success Analytics
-- Aplicación de gestión Lumedix
+- **Análisis:** SQL, Python, Excel, Power Query
+- **Visualización:** Power BI
+- **RR. HH.:** Buk, Novasoft, nómina y seguridad social en Colombia
 
 ## 📫 Contacto
 
